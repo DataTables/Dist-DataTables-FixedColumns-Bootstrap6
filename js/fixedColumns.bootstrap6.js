@@ -1,11 +1,11 @@
-/*! FixedColumns Bootstrap 5 styling 6.1.2 for DataTables
+/*! FixedColumns Bootstrap 6 styling 6.1.2 for DataTables
  * Copyright (c) SpryMedia Ltd - datatables.net/license
  */
 
 (function(factory){
 	if (typeof define === 'function' && define.amd) {
 		// AMD
-		define(['datatables.net-bs6', 'datatables.net-fixedcolumns'], function (dt) {
+		define(['datatables.net-bs', 'datatables.net-fixedcolumns'], function (dt) {
 			return factory(window, document, dt);
 		});
 	}
@@ -20,7 +20,7 @@
 				
 				var DataTable = root.DataTable ?
 					root.DataTable :
-					require('datatables.net-bs6')(root);
+					require('datatables.net-bs')(root);
 
 				if (! root.DataTable.FixedColumns) {
 					require('datatables.net-fixedcolumns')(root);
@@ -32,7 +32,7 @@
 		else {
 			var DataTable = window.DataTable ?
 				window.DataTable :
-				require('datatables.net-bs6');
+				require('datatables.net-bs');
 
 			if (! window.DataTable.FixedColumns) {
 				require('datatables.net-fixedcolumns');
